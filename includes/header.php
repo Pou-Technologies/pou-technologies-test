@@ -173,6 +173,4 @@
         </header>
     </section>
 
-</body>
-
-</html>
+    </section>

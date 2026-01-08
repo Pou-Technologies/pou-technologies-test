@@ -1,9 +1,13 @@
 .full-height {
-    height: 100vh; /* Ocupa el 100% de la altura de la ventana del navegador */
+    height: 100vh;
+    /* Ocupa el 100% de la altura de la ventana del navegador */
     display: flex;
-    flex-direction: column; /* Coloca los elementos en una columna */
-    justify-content: flex-start; /* Alinea los elementos al inicio del contenedor */
-    align-items: center; /* Centra los elementos horizontalmente */
+    flex-direction: column;
+    /* Coloca los elementos en una columna */
+    justify-content: flex-start;
+    /* Alinea los elementos al inicio del contenedor */
+    align-items: center;
+    /* Centra los elementos horizontalmente */
 }
 
 
@@ -30,13 +34,13 @@
 */
 .section-spacer-xl {
     /* Espacio superior e inferior grande, aproximadamente el doble que py-5 */
-    padding-top: 8rem !important; 
+    padding-top: 8rem !important;
     padding-bottom: 8rem !important;
 }
 
 /* Opcional: Define una versión más grande aún */
 .section-spacer-xxl {
-    padding-top: 12rem !important; 
+    padding-top: 12rem !important;
     padding-bottom: 12rem !important;
 }
 
@@ -44,15 +48,18 @@
 .margin-bottom-xl {
     margin-bottom: 6rem !important;
 }
+
 /* Testimonials Section */
 #testimonials {
     padding: 7% 15%;
     text-align: center;
     background-color: white;
 }
+
 /*COLORES PARA LETRAS*/
-#multicolor{
-    font-size: 2em; /* Ajusta el tamaño del texto según sea necesario */
+#multicolor {
+    font-size: 2em;
+    /* Ajusta el tamaño del texto según sea necesario */
     font-weight: normal;
     background: linear-gradient(90deg, blue, #bb0fbb, orange);
     -webkit-background-clip: text;
@@ -60,8 +67,10 @@
     background-clip: text;
     text-fill-color: transparent;
 }
-#colora{
-    font-size: 1em; /* Ajusta el tamaño del texto según sea necesario */
+
+#colora {
+    font-size: 1em;
+    /* Ajusta el tamaño del texto según sea necesario */
     font-weight: normal;
     background: linear-gradient(90deg, blue, #bb0fbb, orange);
     -webkit-background-clip: text;
@@ -82,8 +91,8 @@
     padding: 0;
 }
 
-@media screen and (max-width: 367px){
-    .header-tr{
+@media screen and (max-width: 367px) {
+    .header-tr {
         height: initial;
     }
 }
@@ -91,23 +100,27 @@
 /* Asegura que el botón de toggler esté encima de otros elementos */
 .navbar-toggler {
     position: relative;
-    z-index: 1051; /* Debe ser mayor que el z-index del menú */
+    z-index: 1051;
+    /* Debe ser mayor que el z-index del menú */
 }
 
 /* Asegura que el menú desplegable esté encima de otros elementos */
 .navbar-collapse {
 
-    top: 100%; /* Ajusta según sea necesario */
+    top: 100%;
+    /* Ajusta según sea necesario */
     left: 0;
     right: 0;
-    z-index: 1050; /* Debe ser menor que el z-index del botón de toggler */
+    z-index: 1050;
+    /* Debe ser menor que el z-index del botón de toggler */
 }
 
 
 /* HERO SECTION */
 .hero-section {
     position: relative;
-    height: 100vh; /* Asegura que la sección ocupe toda la altura de la ventana del navegador */
+    height: 100vh;
+    /* Asegura que la sección ocupe toda la altura de la ventana del navegador */
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -118,7 +131,8 @@
 
 .hero-image-container {
     position: absolute;
-    top: -6%; /* Ajusta este valor para subir la imagen */
+    top: -6%;
+    /* Ajusta este valor para subir la imagen */
     left: 0;
     width: 100%;
     height: 100%;
@@ -132,8 +146,10 @@
 .hero-image {
     width: 100%;
     height: auto;
-    object-fit: cover; /* Asegura que la imagen cubra el contenedor sin distorsionarse */
-    object-position: center top; /* Ajusta la posición de la imagen */
+    object-fit: cover;
+    /* Asegura que la imagen cubra el contenedor sin distorsionarse */
+    object-position: center top;
+    /* Ajusta la posición de la imagen */
 }
 
 
@@ -141,27 +157,36 @@
 /* Ajustes para pantallas pequeñas */
 @media (max-width: 576px) {
     .hero-section {
-        height: 100vh; /* Asegura que ocupe toda la altura */
+        height: 100vh;
+        /* Asegura que ocupe toda la altura */
     }
-    
+
     .hero-image-container {
-        top: 0; /* Ajusta la posición de la imagen para que no esté elevada */
+        top: 0;
+        /* Ajusta la posición de la imagen para que no esté elevada */
     }
 
     .hero-image {
-        height: 100%; /* Aumenta el tamaño de la imagen para ocupar más espacio */
-        object-position: center center; /* Centra la imagen completamente */
+        height: 100%;
+        /* Aumenta el tamaño de la imagen para ocupar más espacio */
+        object-position: center center;
+        /* Centra la imagen completamente */
     }
 }
 
 /* HERO TEXT */
 .hero-text {
     position: relative;
-    z-index: 1; /* Asegura que el texto esté por encima de la imagen */
-    color: inherit; /* Mantiene el color original del texto */
-    text-align: center; /* Centra el texto horizontalmente */
-    padding: 20px; /* Ajusta el padding según sea necesario */
-    margin: 0; /* Asegura que no haya desplazamiento del texto */
+    z-index: 1;
+    /* Asegura que el texto esté por encima de la imagen */
+    color: inherit;
+    /* Mantiene el color original del texto */
+    text-align: center;
+    /* Centra el texto horizontalmente */
+    padding: 20px;
+    /* Ajusta el padding según sea necesario */
+    margin: 0;
+    /* Asegura que no haya desplazamiento del texto */
 }
 
 
@@ -183,13 +208,17 @@
 }
 
 /* Movimiento feature box*/
-.featureBox1, .featureBox2, .featureBox3 {
+.featureBox1,
+.featureBox2,
+.featureBox3 {
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 1.5s ease-out, transform 1.5s ease-out;
 }
 
-.featureBox1.visible, .featureBox2.visible, .featureBox3.visible {
+.featureBox1.visible,
+.featureBox2.visible,
+.featureBox3.visible {
     opacity: 1;
     transform: translateY(0);
 }
@@ -233,27 +262,34 @@ breakdown transition
 
  */
 #breakdown {
-    opacity: 0; /* Oculto por defecto */
-    transition: opacity 1s ease-in-out; /* Transición suave de opacidad */
+    opacity: 0;
+    /* Oculto por defecto */
+    transition: opacity 1s ease-in-out;
+    /* Transición suave de opacidad */
 }
 
 #breakdown.visible {
-    opacity: 1; /* Visible cuando se añade la clase 'visible' */
+    opacity: 1;
+    /* Visible cuando se añade la clase 'visible' */
 }
 
 /*NUMBER*/
 .number {
-    font-family: 'Roboto', sans-serif; /* Cambia 'Roboto' a la fuente que desees */
-    font-size: 2rem; /* Ajusta el tamaño según sea necesario */
+    font-family: 'Roboto', sans-serif;
+    /* Cambia 'Roboto' a la fuente que desees */
+    font-size: 2rem;
+    /* Ajusta el tamaño según sea necesario */
 }
 
 /*Card movement*/
 .hover-zoom {
     transition: transform 0.3s ease;
 }
+
 .hover-zoom:hover {
     transform: scale(1.05);
 }
+
 /*FADEIN ONE BY ONE PROJECT*/
 
 /* Estilo base para el fade-in */
@@ -270,10 +306,10 @@ breakdown transition
 }
 
 
-     /* Estilo para la versión de escritorio */
- .hero-text h1 {
-     margin-left: -10px;
- }
+/* Estilo para la versión de escritorio */
+.hero-text h1 {
+    margin-left: -10px;
+}
 
 .hero-text p.lead {
     margin-left: -110px;
@@ -292,7 +328,8 @@ breakdown transition
 }
 
 .image-container:hover .expandable-image {
-    transform: scale(1.2); /* La imagen se agranda un 20% */
+    transform: scale(1.2);
+    /* La imagen se agranda un 20% */
 }
 
 
@@ -309,23 +346,23 @@ breakdown transition
     text-align: center;
     box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.3);
     z-index: 1000;
-  }
-  
-  #cookie-banner button {
+}
+
+#cookie-banner button {
     background-color: #4caf50;
     color: #fff;
     border: none;
     padding: 5px 10px;
     cursor: pointer;
     margin-left: 10px;
-  }
-  
-  #cookie-banner button:hover {
-    background-color: #45a049;
-  }
+}
 
- /* What is WebSphere Section */
- .what-is-section {
+#cookie-banner button:hover {
+    background-color: #45a049;
+}
+
+/* What is WebSphere Section */
+.what-is-section {
     padding: 80px 0;
     background: white;
 }
@@ -344,9 +381,9 @@ breakdown transition
     max-width: 800px;
     margin: 0 auto;
 }
-  
 
-  
+
+
 /* Fondo opcional para diferenciar la sección */
 .solutions-section {
     background: linear-gradient(to bottom right, #8643d3, #eef2f3);
@@ -370,12 +407,13 @@ breakdown transition
     color: black;
     font-size: 1.1rem;
     text-decoration: none;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
 }
+
 .solution-link:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
     background: #a626d8;
     color: white;
 }
@@ -443,6 +481,99 @@ breakdown transition
     transform: scale(1.2);
 }
 
+/* Refactored Inline Styles */
+.hero-title {
+    font-size: 5rem !important;
+    /* using !important to ensure override if bootstrap conflicts, though 5rem is huge */
+}
 
+/* Bootstrap already has fw-normal and fw-light, but ensuring here if needed or using custom names */
+/* .fw-normal { font-weight: normal; } - standard bootstrap */
+/* .fw-light { font-weight: lighter; } - standard bootstrap */
 
+.mt-100 {
+    margin-top: 100px !important;
+}
 
+.separator-line-gradient {
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(to right, #9900ffff, #b930b9ff);
+    margin: 10px auto 0;
+}
+
+.ready-section-bg {
+    background-image: url('../../images/webSiteImages/lightImage.png');
+    /* corrected path and filename */
+    background-size: cover;
+    background-position: center;
+}
+
+.collaborator-img-max {
+    max-width: 300px;
+}
+
+/* Cookie Consent Styles */
+.cookie-consent-container {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.cookie-consent-text {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.cookie-consent-link {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.cookie-consent-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Moved from index.php internal style block */
+/* Fondo suave */
+.customers-section {
+    background: linear-gradient(to bottom right, #f9fafb, #eef2f3);
+}
+
+/* Tarjeta de logo */
+.customer-logo {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+    filter: grayscale(100%);
+    height: 170px;
+    /* altura uniforme */
+}
+
+.customer-logo img {
+    max-height: 130px;
+    object-fit: contain;
+}
+
+.customer-logo:hover {
+    transform: scale(1.08);
+    filter: grayscale(0%);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
